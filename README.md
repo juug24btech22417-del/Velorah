@@ -76,7 +76,8 @@ Open [http://localhost:5173](http://localhost:5173) to view the app.
 - Ollama (Local)
 - LM Studio (Local)
 - OpenAI GPT family (API)
-- Cohere API
+- Gemini API
+- Nvidia NIM (API)
 - More coming soon!
 
 ---
@@ -93,17 +94,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
 ## 🙋‍♂️ Contact
 
-Made by [Your Name Here].  
+Made by [Dhruv].  
 Questions? Suggestions?  
-Open an issue or reach out at [your-email@example.com].
+Open an issue or reach out at [dhruvbijapur@gmail.com].
 
 ---
 
