@@ -1,73 +1,110 @@
-# React + TypeScript + Vite
+# 📝 Velorah: Intelligent Document Summariser
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Velorah is a modern, blazing-fast document summarizer built with [React](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), and [Vite](https://vitejs.dev/).  
+Effortlessly summarize documents using your choice of local or remote AI models!
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Auto-Detect Local Models:**  
+  Instantly finds compatible language models available on your device for summarization—no extra setup needed.
+- **Custom API Integration:**  
+  Easily configure third-party APIs (like OpenAI, Cohere, Ollama, LM Studio, etc.) for remote summarization.
+- **Simple, Clean UI:**  
+  Paste or upload documents, pick a model, and summarize with just a click.
+- **Privacy-First:**  
+  All local document processing stays on your device unless you select an external API.
+- **Fast & Lightweight:**  
+  Powered by Vite for a snappy developer and user experience.
+- **Extensible:**  
+  Modular design allows for easy future model and feature additions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Node.js >= 18.x
+- Yarn or npm
+- For local model functionality: Supported models installed on your device (e.g., Ollama, LM Studio)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/juug24btech22417-del/Velorah.git
+cd Velorah
+npm install
+# or
+yarn
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Running Locally
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
+# or
+yarn dev
 ```
+
+Open [http://localhost:5173](http://localhost:5173) to view the app.
+
+---
+
+## 🛠️ Usage
+
+1. **Open Velorah in your browser.**
+2. **Paste or upload** your document/text.
+3. **Select a Model:**
+   - Auto-detection surfaces available local models for you to choose from.
+   - Or **Paste an API URL/key** for popular remote LLM services (OpenAI, Cohere, etc.).
+4. **Click "Summarize"**—see instant results!
+
+---
+
+## 📸 Screenshots
+
+<!-- Replace with your own screenshots -->
+![Velorah - Model Selection](assets/screenshots/model-selection.png)
+![Velorah - Result](assets/screenshots/result.png)
+
+---
+
+## ⚡ Supported Models/APIs
+
+- Ollama (Local)
+- LM Studio (Local)
+- OpenAI GPT family (API)
+- Cohere API
+- More coming soon!
+
+---
+
+## 🧩 Extending & Contributing
+
+Velorah is open for contributions!
+
+- **Add support for new models** (local or remote).
+- **Improve the summarization workflow or UI.**
+- **Fix bugs, improve docs, or request features!**
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+## 🙋‍♂️ Contact
+
+Made by [Your Name Here].  
+Questions? Suggestions?  
+Open an issue or reach out at [your-email@example.com].
+
+---
+
+> **Built with ❤️ using React + Vite + TypeScript**
